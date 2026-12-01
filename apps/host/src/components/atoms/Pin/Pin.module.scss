@@ -1,0 +1,10 @@
+.pin {
+  display: flex;
+  gap: var(--space-4);
+  margin: 0;
+  font-size: clamp(2.5rem, 9vw, 5rem);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.08em;
+  color: var(--color-primary);
+}

@@ -1,0 +1,17 @@
+@use 'mixins';
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-3) var(--space-5);
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-primary);
+  font-weight: 700;
+  cursor: pointer;
+
+  &:has(:focus-visible) { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+}
+
+.input { @include mixins.visually-hidden; }

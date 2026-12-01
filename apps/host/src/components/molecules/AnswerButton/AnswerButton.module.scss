@@ -1,0 +1,30 @@
+@use 'mixins';
+
+.button {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: 4.5rem;
+  padding: var(--space-3) var(--space-4);
+  border: 3px solid transparent;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+
+  @include mixins.focus-ring;
+
+  &:disabled { opacity: 0.55; cursor: default; }
+  &:not(:disabled):active { transform: scale(0.98); }
+}
+
+.text { flex: 1; overflow-wrap: anywhere; }
+.color0 { border-color: var(--color-answer-a); }
+.color1 { border-color: var(--color-answer-b); }
+.color2 { border-color: var(--color-answer-c); }
+.color3 { border-color: var(--color-answer-d); }

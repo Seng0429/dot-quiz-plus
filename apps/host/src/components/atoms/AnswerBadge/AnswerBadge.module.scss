@@ -1,0 +1,16 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-width: 3.5rem;
+  justify-content: center;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  color: #fff;
+  font-weight: 800;
+}
+
+.a { background: var(--color-answer-a); }
+.b { background: var(--color-answer-b); }
+.c { background: var(--color-answer-c); }
+.d { background: var(--color-answer-d); }

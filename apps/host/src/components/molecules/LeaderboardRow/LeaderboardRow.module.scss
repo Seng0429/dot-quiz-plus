@@ -1,0 +1,21 @@
+@use 'mixins';
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-alt);
+  font-size: 1.25rem;
+
+  &:first-child { font-size: 1.6rem; font-weight: 800; }
+}
+
+.you { outline: 3px solid var(--color-primary); background: var(--color-surface); }
+.rank { min-width: 2rem; font-weight: 800; color: var(--color-primary); }
+.name { flex: 1; overflow-wrap: anywhere; }
+.score { font-weight: 800; font-variant-numeric: tabular-nums; }
+.up { color: var(--color-success); }
+.down { color: var(--color-danger); }
+.srOnly { @include mixins.visually-hidden; }

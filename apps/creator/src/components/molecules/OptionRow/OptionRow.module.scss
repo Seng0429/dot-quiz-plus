@@ -1,0 +1,14 @@
+.row {
+  display: grid;
+  grid-template-columns: auto auto 1fr auto;
+  align-items: start;
+  gap: var(--space-2);
+  padding: var(--space-2);
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+}
+
+.correct { border-color: var(--color-success); background: var(--color-surface-alt); }
+.radio { width: 1.25rem; height: 1.25rem; margin-top: var(--space-3); accent-color: var(--color-success); }
+.letter { margin-top: var(--space-2); font-weight: 800; color: var(--color-primary); }
+.text { min-width: 0; }

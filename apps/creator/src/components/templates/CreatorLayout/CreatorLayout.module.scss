@@ -1,0 +1,8 @@
+@use 'breakpoints';
+
+.layout { max-width: 820px; margin: 0 auto; padding: var(--space-5) var(--space-4); @include breakpoints.respond-to(md) { padding: var(--space-8) var(--space-6); } }
+.header { margin-bottom: var(--space-5); }
+.brand { margin: 0 0 var(--space-2); color: var(--color-primary); }
+.lead { margin: 0; color: var(--color-text-muted); line-height: 1.5; }
+.main { display: grid; gap: var(--space-5); }
+.footer { margin-top: var(--space-8); color: var(--color-text-muted); }

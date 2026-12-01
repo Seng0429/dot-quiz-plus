@@ -1,0 +1,21 @@
+@use 'breakpoints';
+
+.lobby { display: grid; gap: var(--space-5); }
+.title { margin: 0; }
+
+.join {
+  display: grid;
+  gap: var(--space-5);
+  align-items: center;
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-alt);
+
+  @include breakpoints.respond-to(md) { grid-template-columns: 1fr auto; }
+}
+
+.step { margin: 0 0 var(--space-1); font-size: 1.25rem; }
+.qr { padding: var(--space-3); border-radius: var(--radius-md); background: #fff; line-height: 0; }
+.count { margin: 0; }
+.players { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }

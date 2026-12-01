@@ -1,0 +1,28 @@
+@use 'mixins';
+
+.card { list-style: none; padding: var(--space-5); border: 2px solid var(--color-surface-alt); border-radius: var(--radius-lg); background: var(--color-surface); }
+.hasProblems { border-color: var(--color-danger); }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-3); }
+.title { margin: 0; font-size: 1.1rem; color: var(--color-primary); }
+.tools { display: flex; gap: var(--space-1); }
+.options { margin: var(--space-4) 0 0; padding: 0; border: 0; }
+.legend { padding: 0; margin-bottom: var(--space-2); font-weight: 700; }
+.optionList { display: grid; gap: var(--space-1); margin: 0; padding: 0; list-style: none; }
+
+.addOption {
+  margin-top: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border: 2px dashed var(--color-primary);
+  border-radius: var(--radius-md);
+  background: none;
+  color: var(--color-primary);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+
+  @include mixins.focus-ring;
+}
+
+.time { display: flex; align-items: center; gap: var(--space-3); margin-top: var(--space-4); font-weight: 600; }
+.timeInput { width: 5.5rem; padding: var(--space-2) var(--space-3); border: 2px solid var(--color-surface-alt); border-radius: var(--radius-md); font: inherit; background: var(--color-surface); color: var(--color-text); @include mixins.focus-ring; &[aria-invalid='true'] { border-color: var(--color-danger); } }
+.problems { margin: var(--space-4) 0 0; padding-left: var(--space-5); color: var(--color-danger); font-weight: 600; line-height: 1.5; }

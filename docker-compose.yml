@@ -1,0 +1,15 @@
+# Local Redis for the host app. Start it with:  docker compose up -d redis
+# Then run the host with:  GAME_STORE=redis npm run dev:host
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - '6379:6379'
+    # Games are temporary. No disk persistence is needed (a restart of the server is covered
+    # by Redis staying up; a restart of Redis itself ends the running games, which is acceptable).
+    command: ['redis-server', '--save', '', '--appendonly', 'no']
+    healthcheck:
+      test: ['CMD', 'redis-cli', 'ping']
+      interval: 5s
+      timeout: 3s
+      retries: 5

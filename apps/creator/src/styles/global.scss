@@ -1,0 +1,16 @@
+@use 'tokens';
+
+@include tokens.emit;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background: var(--color-surface-alt);
+}

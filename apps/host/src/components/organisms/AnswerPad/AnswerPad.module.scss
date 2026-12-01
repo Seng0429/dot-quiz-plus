@@ -1,0 +1,7 @@
+.pad { display: grid; gap: var(--space-4); }
+.header { display: flex; justify-content: space-between; align-items: center; }
+.progress { margin: 0; color: var(--color-text-muted); font-weight: 600; }
+.text { margin: 0; font-size: 1.5rem; line-height: 1.25; overflow-wrap: anywhere; }
+.options { display: grid; gap: var(--space-3); }
+.sent { margin: 0; text-align: center; font-weight: 700; color: var(--color-primary); }
+.error { margin: 0; text-align: center; color: var(--color-danger); font-weight: 600; }

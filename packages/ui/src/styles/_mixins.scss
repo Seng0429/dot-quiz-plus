@@ -1,0 +1,22 @@
+// Small reusable style recipes.
+
+// Visible keyboard focus that does not appear on mouse clicks.
+@mixin focus-ring($color: var(--color-primary)) {
+  &:focus-visible {
+    outline: 3px solid $color;
+    outline-offset: 2px;
+  }
+}
+
+// Hide visually but keep available to screen readers.
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

@@ -1,0 +1,6 @@
+.layout { max-width: 520px; min-height: 100dvh; margin: 0 auto; padding: var(--space-4); }
+.header { display: flex; justify-content: space-between; margin-bottom: var(--space-4); font-weight: 800; }
+.name { margin: 0; color: var(--color-primary); overflow-wrap: anywhere; }
+.score { margin: 0; font-variant-numeric: tabular-nums; }
+.connection { margin: 0 0 var(--space-3); padding: var(--space-2) var(--space-3); border-radius: var(--radius-md); background: var(--color-surface-alt); color: var(--color-danger); font-weight: 600; }
+.main { display: grid; gap: var(--space-4); }

@@ -1,0 +1,32 @@
+{
+  "name": "dotquiz",
+  "private": true,
+  "license": "MIT",
+  "version": "0.1.0",
+  "description": "dotQuiz: a quiz creator and a live quiz game host, as two independent Next.js apps.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n creator,host -c cyan,magenta \"npm run dev -w @dotquiz/creator\" \"npm run dev -w @dotquiz/host\"",
+    "dev:creator": "npm run dev -w @dotquiz/creator",
+    "dev:host": "npm run dev -w @dotquiz/host",
+    "build": "npm run build -w @dotquiz/creator -w @dotquiz/host",
+    "start": "concurrently -k -n creator,host -c cyan,magenta \"npm run start -w @dotquiz/creator\" \"npm run start -w @dotquiz/host\"",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "eslint .",
+    "demo:isolation": "node scripts/failure-isolation.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "concurrently": "^9.2.0",
+    "eslint": "^9.39.0",
+    "typescript": "^5.9.0",
+    "typescript-eslint": "^8.46.0"
+  }
+}

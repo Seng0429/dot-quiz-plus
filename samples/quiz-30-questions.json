@@ -1,0 +1,327 @@
+{
+  "format": "dotquiz.quiz",
+  "version": 1,
+  "title": "General knowledge: 30-question test",
+  "description": "A mixed set of 30 questions for testing a full game: 2, 3 and 4 option questions, different timers, and every answer position.",
+  "questions": [
+    {
+      "text": "Which planet is known as the Red Planet?",
+      "options": [
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Mercury"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "How many continents are there on Earth?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correct": 2,
+      "time": 10
+    },
+    {
+      "text": "What is the chemical symbol for water?",
+      "options": [
+        "H2O",
+        "CO2",
+        "O2",
+        "NaCl"
+      ],
+      "correct": 0,
+      "time": 10
+    },
+    {
+      "text": "Which ocean is the largest?",
+      "options": [
+        "Atlantic",
+        "Indian",
+        "Arctic",
+        "Pacific"
+      ],
+      "correct": 3,
+      "time": 15
+    },
+    {
+      "text": "Is the Great Wall of China visible from the Moon with the naked eye?",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "Who painted the Mona Lisa?",
+      "options": [
+        "Vincent van Gogh",
+        "Leonardo da Vinci",
+        "Pablo Picasso",
+        "Claude Monet"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "What is the capital city of Malaysia?",
+      "options": [
+        "Kuala Lumpur",
+        "Putrajaya",
+        "Johor Bahru",
+        "George Town"
+      ],
+      "correct": 0,
+      "time": 10
+    },
+    {
+      "text": "How many sides does a hexagon have?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correct": 1,
+      "time": 10
+    },
+    {
+      "text": "Which gas do plants absorb from the air for photosynthesis?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "The Pacific Ocean is larger than all of Earth's land combined.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 0,
+      "time": 15
+    },
+    {
+      "text": "What is the largest mammal in the world?",
+      "options": [
+        "African elephant",
+        "Blue whale",
+        "Giraffe",
+        "Polar bear"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "In which year did the first human land on the Moon?",
+      "options": [
+        "1959",
+        "1965",
+        "1969",
+        "1975"
+      ],
+      "correct": 2,
+      "time": 20
+    },
+    {
+      "text": "Which language has the most native speakers worldwide?",
+      "options": [
+        "English",
+        "Spanish",
+        "Hindi",
+        "Mandarin Chinese"
+      ],
+      "correct": 3,
+      "time": 20
+    },
+    {
+      "text": "What is 12 multiplied by 12?",
+      "options": [
+        "124",
+        "132",
+        "144",
+        "148"
+      ],
+      "correct": 2,
+      "time": 10
+    },
+    {
+      "text": "Which country gave the Statue of Liberty to the United States?",
+      "options": [
+        "United Kingdom",
+        "France",
+        "Spain"
+      ],
+      "correct": 1,
+      "time": 20
+    },
+    {
+      "text": "How many players from one team are on a football (soccer) pitch during a match?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "What is the hardest natural substance on Earth?",
+      "options": [
+        "Gold",
+        "Iron",
+        "Diamond",
+        "Quartz"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "Which planet has the most prominent rings?",
+      "options": [
+        "Saturn",
+        "Mars",
+        "Earth",
+        "Mercury"
+      ],
+      "correct": 0,
+      "time": 10
+    },
+    {
+      "text": "Sound travels faster in air than in water.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 1,
+      "time": 20
+    },
+    {
+      "text": "What is the smallest prime number?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "Which element has the atomic number 1?",
+      "options": [
+        "Helium",
+        "Hydrogen",
+        "Lithium",
+        "Carbon"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "Who wrote the play Romeo and Juliet?",
+      "options": [
+        "Charles Dickens",
+        "William Shakespeare",
+        "Jane Austen",
+        "Mark Twain"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "What is the longest river in South America?",
+      "options": [
+        "Orinoco",
+        "Amazon",
+        "Paraná",
+        "Magdalena"
+      ],
+      "correct": 1,
+      "time": 20
+    },
+    {
+      "text": "How many bones does an adult human body have?",
+      "options": [
+        "186",
+        "206",
+        "226",
+        "256"
+      ],
+      "correct": 1,
+      "time": 20
+    },
+    {
+      "text": "Which musical instrument has 88 keys on a standard model?",
+      "options": [
+        "Violin",
+        "Guitar",
+        "Piano",
+        "Flute"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "Which is the tallest mountain above sea level?",
+      "options": [
+        "K2",
+        "Mount Everest",
+        "Kangchenjunga",
+        "Mount Kilimanjaro"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "What does CPU stand for?",
+      "options": [
+        "Central Processing Unit",
+        "Computer Personal Unit",
+        "Central Program Utility"
+      ],
+      "correct": 0,
+      "time": 15
+    },
+    {
+      "text": "In HTML, which tag creates a hyperlink?",
+      "options": [
+        "<link>",
+        "<a>",
+        "<href>",
+        "<url>"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "Which currency is used in Japan?",
+      "options": [
+        "Won",
+        "Yuan",
+        "Yen",
+        "Baht"
+      ],
+      "correct": 2,
+      "time": 10
+    },
+    {
+      "text": "Water boils at 100 degrees Celsius at sea level.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 0,
+      "time": 10
+    }
+  ]
+}

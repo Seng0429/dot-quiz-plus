@@ -1,0 +1,24 @@
+@use 'mixins';
+
+.zone {
+  display: grid;
+  gap: var(--space-2);
+  place-items: center;
+  padding: var(--space-8) var(--space-4);
+  border: 3px dashed var(--color-primary);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  text-align: center;
+  cursor: pointer;
+
+  &:has(:focus-visible) {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+.dragging { background: var(--color-surface-alt); }
+.disabled { opacity: 0.6; cursor: progress; }
+.label { font-size: 1.25rem; font-weight: 700; color: var(--color-primary); }
+.hint { color: var(--color-text-muted); }
+.input { @include mixins.visually-hidden; }

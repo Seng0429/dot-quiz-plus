@@ -1,0 +1,5 @@
+.panel { display: grid; gap: var(--space-5); }
+.title { margin: 0; }
+.note { margin: 0; color: var(--color-text-muted); }
+.error { margin: 0; color: var(--color-danger); font-weight: 600; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }

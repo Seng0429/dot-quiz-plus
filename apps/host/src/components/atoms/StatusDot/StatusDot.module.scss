@@ -1,0 +1,9 @@
+.dot {
+  display: inline-block;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+}
+
+.online { background: var(--color-success); }
+.offline { background: var(--color-text-muted); opacity: 0.5; }

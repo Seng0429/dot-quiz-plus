@@ -1,0 +1,22 @@
+@use 'mixins';
+
+.field { position: relative; display: grid; gap: var(--space-1); }
+.label { font-weight: 700; }
+.hidden { @include mixins.visually-hidden; }
+
+.input {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: 2px solid var(--color-surface-alt);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  resize: vertical;
+
+  @include mixins.focus-ring;
+}
+
+.invalid { border-color: var(--color-danger); }
+.counter { justify-self: end; font-size: 0.8rem; color: var(--color-text-muted); font-variant-numeric: tabular-nums; }
+.over { color: var(--color-danger); font-weight: 700; }

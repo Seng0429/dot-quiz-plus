@@ -1,0 +1,19 @@
+@use 'mixins';
+
+.form { display: grid; gap: var(--space-4); }
+.title { margin: 0; color: var(--color-primary); }
+.field { display: grid; gap: var(--space-1); font-weight: 600; }
+
+.input {
+  padding: var(--space-3);
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 1.25rem;
+
+  @include mixins.focus-ring;
+}
+
+.error { margin: 0; color: var(--color-danger); font-weight: 600; }

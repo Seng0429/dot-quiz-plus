@@ -1,0 +1,6 @@
+.section { display: grid; gap: var(--space-4); }
+.heading { margin: 0; font-size: 1.2rem; }
+.count { font-weight: 400; color: var(--color-text-muted); }
+.empty { margin: 0; color: var(--color-text-muted); }
+.list { display: grid; gap: var(--space-4); margin: 0; padding: 0; }
+.full { color: var(--color-text-muted); }
